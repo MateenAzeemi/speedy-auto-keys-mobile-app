@@ -1,0 +1,111 @@
+import {StyleSheet, Platform} from 'react-native';
+import {COLORS, FONTS, THEME} from '../../constants/constants';
+import {Responsive} from '../../components/responsive';
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: THEME.WHITE,
+  },
+  safeArea: {
+    flex: 1,
+    paddingBottom: Responsive.getHeight(8),
+  },
+  listContent: {
+    paddingBottom: Responsive.getHeight(12),
+    // paddingHorizontal: Responsive.moderateScale(15),
+    paddingHorizontal: Responsive.getWidth(4),
+  },
+  emptyCartContainer: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingHorizontal: Responsive.getWidth(4),
+  },
+  emptyCartText: {
+    fontSize: Responsive.getFontSize(18),
+    fontFamily: FONTS.BOLD2,
+    color: THEME.PRIMARY,
+    marginBottom: Responsive.getHeight(2),
+    textAlign: 'center',
+  },
+  startShoppingButton: {
+    backgroundColor: THEME.PRIMARY,
+    // paddingVertical: Responsive.moderateScale(12),
+    paddingVertical: Responsive.getHeight(1.2),
+    // paddingHorizontal: Responsive.moderateScale(20),
+    paddingHorizontal: Responsive.getWidth(4),
+    borderRadius: Responsive.moderateScale(8),
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    elevation: 2,
+    shadowColor: THEME.BLACK,
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+  },
+  startShoppingButtonText: {
+    color: THEME.WHITE,
+    fontFamily: FONTS.BOLD2,
+    fontSize: Responsive.getFontSize(16),
+    // marginLeft: Responsive.moderateScale(10),
+    marginLeft: Responsive.getWidth(1),
+  },
+  summaryWrapper: {
+    marginTop: Responsive.getHeight(2),
+    paddingBottom: Responsive.getHeight(2),
+  },
+  checkoutButtonWrapper: {
+    backgroundColor: THEME.WHITE,
+    // paddingHorizontal: Responsive.moderateScale(15),
+    paddingHorizontal: Responsive.getWidth(4),
+    // paddingVertical: Responsive.moderateScale(10),
+    paddingVertical: Responsive.getHeight(1),
+    borderTopWidth: 1,
+    borderTopColor: THEME.BLACK + '10',
+    elevation: 10,
+    shadowColor: THEME.BLACK,
+    shadowOffset: { width: 0, height: -2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+  },
+  checkoutButton: {
+    backgroundColor: THEME.PRIMARY,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    // paddingVertical: Responsive.moderateScale(12),
+    paddingVertical: Responsive.getHeight(1.2),
+    // paddingHorizontal: Responsive.moderateScale(15),
+    paddingHorizontal: Responsive.getWidth(4),
+    borderRadius: Responsive.moderateScale(8),
+    elevation: 2,
+    shadowColor: THEME.BLACK,
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 4,
+  },
+  checkoutButtonDisabled: {
+    backgroundColor: THEME.BLACK + '40',
+    opacity: 0.6,
+    elevation: 1,
+    shadowOpacity: 0.05,
+  },
+  checkoutButtonText: {
+    color: THEME.WHITE,
+    fontFamily: FONTS.BOLD2,
+    fontSize: Responsive.getFontSize(16),
+  },
+  checkoutAmount: {
+    color: THEME.WHITE,
+    fontFamily: FONTS.BOLD2,
+    fontSize: Responsive.getFontSize(16),
+  },
+  checkoutButtonTextDisabled: {
+    color: THEME.BLACK + '60',
+  },
+  checkoutAmountDisabled: {
+    color: THEME.BLACK + '60',
+  },
+});

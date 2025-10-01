@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/BAUHS93.ttf",
+      "sha1": "a78fcfce2cbcb2f454ccca9b352eaa6bcea4b0d0"
+    },
+    {
+      "path": "src/assets/fonts/Bauhaus 93 Regular.ttf",
+      "sha1": "a41824fe5fb0f722461654b5d5252dba9c86ab3c"
+    },
+    {
+      "path": "src/assets/fonts/SpaceGroteskBold.ttf",
+      "sha1": "b2aa14fa837cf3ed5e647c87906e88238d88c548"
+    },
+    {
+      "path": "src/assets/fonts/SpaceGroteskLight.ttf",
+      "sha1": "37a7dffc1d580f94f9204b8a90f6c60bed9f500e"
+    },
+    {
+      "path": "src/assets/fonts/SpaceGroteskRegular.ttf",
+      "sha1": "d1666e3605d713802650ab26c0914238ca124274"
+    }
+  ]
+}

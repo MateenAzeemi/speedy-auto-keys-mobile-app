@@ -1,0 +1,210 @@
+import { StyleSheet } from 'react-native';
+import { FONTS, THEME, COLORS } from '../../constants/constants';
+import { Responsive } from '../../components/responsive';
+
+export default StyleSheet.create({
+    container: {
+        flex: 1,
+        backgroundColor: '#F8F9FA',
+    },
+    skeletonContainer: {
+        padding: Responsive.getWidth(4),
+    },
+    productList: {
+        padding: Responsive.getWidth(4),
+    },
+    emptyText: {
+        fontSize: Responsive.getFontSize(12),
+        fontFamily: FONTS.REGULAR2,
+        color: '#666666',
+        textAlign: 'center',
+        marginTop: Responsive.getHeight(4),
+        letterSpacing: 0.2,
+    },
+    filterBadgesOuterContainer: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        paddingHorizontal: Responsive.getWidth(4),
+        paddingVertical: Responsive.getHeight(1),
+        backgroundColor: '#FFFFFF',
+        borderBottomWidth: 1,
+        borderBottomColor: '#EEEEEE',
+    },
+    filterBadgesScrollContainer: {
+        flexGrow: 1,
+        flexDirection: 'row',
+        gap: Responsive.getWidth(2),
+    },
+    filterBadge: {
+        backgroundColor: '#F0F7FF',
+        paddingVertical: Responsive.getHeight(0.5),
+        paddingHorizontal: Responsive.getWidth(3),
+        borderRadius: Responsive.moderateScale(12),
+        borderWidth: 1,
+        borderColor: '#E3F2FD',
+    },
+    filterBadgeText: {
+        fontSize: Responsive.getFontSize(11),
+        fontFamily: FONTS.REGULAR2,
+        color: THEME.PRIMARY,
+        letterSpacing: 0.1,
+    },
+    clearAllButton: {
+        backgroundColor: THEME.PRIMARY,
+        width: Responsive.getWidth(7),
+        height: Responsive.getWidth(7),
+        borderRadius: Responsive.getWidth(3.5),
+        justifyContent: 'center',
+        alignItems: 'center',
+        marginLeft: Responsive.getWidth(2),
+    },
+    // Product Card Styles
+    productCard: {
+        backgroundColor: '#FFFFFF',
+        borderRadius: Responsive.moderateScale(8),
+        marginBottom: Responsive.getHeight(2),
+        padding: Responsive.getWidth(3),
+        elevation: 2,
+    },
+    productImage: {
+        width: '100%',
+        height: Responsive.getHeight(15),
+        borderRadius: Responsive.moderateScale(6),
+        marginBottom: Responsive.getHeight(1),
+    },
+    productTitle: {
+        fontSize: Responsive.getFontSize(13),
+        fontFamily: FONTS.BOLD2,
+        color: '#212121',
+        marginBottom: Responsive.getHeight(0.5),
+        letterSpacing: 0.2,
+    },
+    vehicleInfo: {
+        fontSize: Responsive.getFontSize(11),
+        fontFamily: FONTS.REGULAR2,
+        color: '#666666',
+        marginBottom: Responsive.getHeight(0.5),
+        letterSpacing: 0.1,
+    },
+    priceContainer: {
+        flexDirection: 'row',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        marginTop: Responsive.getHeight(0.5),
+    },
+    price: {
+        fontSize: Responsive.getFontSize(15),
+        fontFamily: FONTS.BOLD2,
+        color: THEME.PRIMARY,
+        letterSpacing: 0.3,
+    },
+    verifyButton: {
+        backgroundColor: '#F5F5F5',
+        paddingVertical: Responsive.getHeight(0.8),
+        paddingHorizontal: Responsive.getWidth(3),
+        borderRadius: Responsive.moderateScale(15),
+        borderWidth: 1,
+        borderColor: THEME.PRIMARY,
+    },
+    verifyButtonText: {
+        fontSize: Responsive.getFontSize(10),
+        fontFamily: FONTS.BOLD2,
+        color: THEME.PRIMARY,
+        letterSpacing: 0.1,
+    },
+    // Search Bar Styles
+    searchContainer: {
+        backgroundColor: '#FFFFFF',
+        paddingHorizontal: Responsive.getWidth(4),
+        paddingVertical: Responsive.getHeight(1.5),
+        borderBottomWidth: 1,
+        borderBottomColor: '#EEEEEE',
+    },
+    searchInput: {
+        backgroundColor: '#F5F5F5',
+        borderRadius: Responsive.moderateScale(8),
+        paddingHorizontal: Responsive.getWidth(4),
+        paddingVertical: Responsive.getHeight(1.2),
+        fontSize: Responsive.getFontSize(12),
+        fontFamily: FONTS.REGULAR2,
+        color: '#212121',
+    },
+    searchIcon: {
+        position: 'absolute',
+        right: Responsive.getWidth(5.5),
+        top: '50%',
+        transform: [{ translateY: -10 }],
+    },
+    // Filter Modal Styles
+    modalContainer: {
+        flex: 1,
+        backgroundColor: 'rgba(0, 0, 0, 0.5)',
+        justifyContent: 'flex-end',
+    },
+    modalContent: {
+        backgroundColor: '#FFFFFF',
+        borderTopLeftRadius: Responsive.moderateScale(16),
+        borderTopRightRadius: Responsive.moderateScale(16),
+        paddingTop: Responsive.getHeight(2),
+        maxHeight: '80%',
+    },
+    modalHeader: {
+        flexDirection: 'row',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        paddingHorizontal: Responsive.getWidth(4),
+        paddingBottom: Responsive.getHeight(2),
+        borderBottomWidth: 1,
+        borderBottomColor: '#EEEEEE',
+    },
+    modalTitle: {
+        fontSize: Responsive.getFontSize(15),
+        fontFamily: FONTS.BOLD2,
+        color: '#212121',
+        letterSpacing: 0.2,
+    },
+    closeButton: {
+        padding: Responsive.getWidth(2),
+    },
+    filterSection: {
+        paddingHorizontal: Responsive.getWidth(4),
+        paddingVertical: Responsive.getHeight(2),
+    },
+    filterTitle: {
+        fontSize: Responsive.getFontSize(13),
+        fontFamily: FONTS.BOLD2,
+        color: '#212121',
+        marginBottom: Responsive.getHeight(1.5),
+        letterSpacing: 0.2,
+        textTransform: 'uppercase',
+    },
+    filterOption: {
+        paddingVertical: Responsive.getHeight(1),
+        borderBottomWidth: 1,
+        borderBottomColor: '#EEEEEE',
+    },
+    filterOptionText: {
+        fontSize: Responsive.getFontSize(12),
+        fontFamily: FONTS.REGULAR2,
+        color: '#666666',
+        letterSpacing: 0.1,
+    },
+    selectedFilterOption: {
+        color: THEME.PRIMARY,
+        fontFamily: FONTS.BOLD2,
+    },
+    applyButton: {
+        backgroundColor: THEME.PRIMARY,
+        marginHorizontal: Responsive.getWidth(4),
+        marginVertical: Responsive.getHeight(2),
+        paddingVertical: Responsive.getHeight(1.5),
+        borderRadius: Responsive.moderateScale(25),
+        alignItems: 'center',
+    },
+    applyButtonText: {
+        fontSize: Responsive.getFontSize(13),
+        fontFamily: FONTS.BOLD2,
+        color: '#FFFFFF',
+        letterSpacing: 0.2,
+    },
+});
